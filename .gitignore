@@ -1,0 +1,5 @@
+node_modules/
+backend/inamigos.db
+backend/.env
+*.log
+.DS_Store

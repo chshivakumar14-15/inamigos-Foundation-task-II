@@ -1,0 +1,10 @@
+{
+  "name": "inamigos-foundation-website",
+  "version": "1.0.0",
+  "description": "InAmigos Foundation - Full Stack Website",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "start": "cd backend && node server.js",
+    "dev": "cd backend && npx nodemon server.js"
+  }
+}
